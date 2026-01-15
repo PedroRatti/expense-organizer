@@ -1,0 +1,29 @@
+rules:
+  Mercado:
+    - mercado
+    - supermercado
+    - atacad
+    - padaria
+  Transporte:
+    - uber
+    - "99"
+    - gasolina
+    - combust
+    - estacionamento
+  Assinaturas:
+    - netflix
+    - spotify
+    - prime
+  Saúde:
+    - farmacia
+    - remédio
+    - consulta
+  Alimentação:
+    - ifood
+    - restaurante
+    - lanche
+  Educação:
+    - curso
+    - udemy
+    - alura
+default: Outros
